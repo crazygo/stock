@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-09T05:37:00.498757+00:00",
-  "as_of": "2026-12-08",
+  "generated_at_utc": "2026-12-10T05:37:32.572504+00:00",
+  "as_of": "2026-12-09",
   "execution": {
     "github_repository": "crazygo/stock",
-    "github_run_id": "48237329854",
+    "github_run_id": "48480924898",
     "github_run_attempt": "1"
   },
   "purpose": "candidate_generation_not_investment_advice",
@@ -38,7 +38,7 @@
   },
   "counts": {
     "universe": 5297,
-    "complete_bar_history": 4879,
+    "complete_bar_history": 4876,
     "matched": 0
   },
   "diagnostics": {
@@ -51,27 +51,27 @@
     "funnel": [
       {
         "step": "price_50_200",
-        "passed": 927,
-        "rejected_at_step": 3952,
+        "passed": 928,
+        "rejected_at_step": 3948,
         "survival_from_previous_pct": 19.0
       },
       {
         "step": "drop_18_45_pct",
-        "passed": 3,
-        "rejected_at_step": 924,
-        "survival_from_previous_pct": 0.3
+        "passed": 2,
+        "rejected_at_step": 926,
+        "survival_from_previous_pct": 0.2
       },
       {
         "step": "flat_range_le_7_pct",
-        "passed": 1,
+        "passed": 0,
         "rejected_at_step": 2,
-        "survival_from_previous_pct": 33.3
+        "survival_from_previous_pct": 0.0
       },
       {
         "step": "abs_flat_slope_le_3_5_pct",
         "passed": 0,
-        "rejected_at_step": 1,
-        "survival_from_previous_pct": 0.0
+        "rejected_at_step": 0,
+        "survival_from_previous_pct": null
       },
       {
         "step": "flat_vol_le_2_2_pct",
@@ -94,102 +94,88 @@
     ],
     "distributions": {
       "price_pool_drop_pct": {
-        "count": 927,
-        "p10": -4.85,
-        "p25": -1.52,
-        "p50": 0.77,
-        "p75": 3.85,
-        "p90": 7.48
+        "count": 928,
+        "p10": -4.18,
+        "p25": -1.61,
+        "p50": 0.32,
+        "p75": 2.56,
+        "p90": 5.52
       },
       "drop_pool_flat_range_pct": {
-        "count": 3,
-        "p10": 9.03,
-        "p25": 12.11,
-        "p50": 17.23,
-        "p75": 25.27,
-        "p90": 30.09
+        "count": 2,
+        "p10": 12.54,
+        "p25": 13.32,
+        "p50": 14.62,
+        "p75": 15.93,
+        "p90": 16.71
       },
       "drop_pool_abs_flat_slope_pct": {
-        "count": 3,
-        "p10": 3.3,
-        "p25": 3.59,
-        "p50": 4.07,
-        "p75": 14.32,
-        "p90": 20.48
+        "count": 2,
+        "p10": 6.91,
+        "p25": 7.05,
+        "p50": 7.28,
+        "p75": 7.5,
+        "p90": 7.64
       },
       "drop_pool_flat_realized_vol_pct": {
-        "count": 3,
-        "p10": 1.88,
-        "p25": 2.52,
-        "p50": 3.58,
-        "p75": 3.84,
-        "p90": 4.0
+        "count": 2,
+        "p10": 1.98,
+        "p25": 2.28,
+        "p50": 2.78,
+        "p75": 3.28,
+        "p90": 3.58
       },
       "drop_pool_max_abs_daily_return_pct": {
-        "count": 3,
-        "p10": 4.05,
-        "p25": 4.66,
-        "p50": 5.68,
-        "p75": 6.53,
-        "p90": 7.04
+        "count": 2,
+        "p10": 4.04,
+        "p25": 4.31,
+        "p50": 4.77,
+        "p75": 5.22,
+        "p90": 5.5
       },
       "drop_pool_avg_dollar_volume_m": {
-        "count": 3,
-        "p10": 31.21,
-        "p25": 48.06,
-        "p50": 76.15,
-        "p75": 111.59,
-        "p90": 132.84
+        "count": 2,
+        "p10": 156.79,
+        "p25": 182.95,
+        "p50": 226.55,
+        "p75": 270.15,
+        "p90": 296.31
       }
     },
     "independent_passes_after_price_and_drop": {
-      "drop_pool": 3,
-      "flat_range": 1,
-      "flat_slope": 1,
+      "drop_pool": 2,
+      "flat_range": 0,
+      "flat_slope": 0,
       "flat_vol": 1,
       "max_daily_move": 0,
       "liquidity": 2
     },
     "drop_pool_details": [
       {
-        "ticker": "AGL",
-        "drop_pct": -25.56,
-        "flat_range_pct": 33.3,
-        "abs_flat_slope_pct": 24.58,
-        "flat_realized_vol_pct": 4.1,
-        "max_abs_flat_daily_return_pct": 7.38,
-        "avg_dollar_volume_m": 19.97,
+        "ticker": "WSM",
+        "drop_pct": -20.53,
+        "flat_range_pct": 12.02,
+        "abs_flat_slope_pct": 7.73,
+        "flat_realized_vol_pct": 1.78,
+        "max_abs_flat_daily_return_pct": 3.86,
+        "avg_dollar_volume_m": 313.75,
         "failed_conditions": [
           "flat_range",
-          "flat_slope",
-          "flat_vol",
-          "max_daily_move",
-          "liquidity"
-        ]
-      },
-      {
-        "ticker": "DK",
-        "drop_pct": -19.02,
-        "flat_range_pct": 6.98,
-        "abs_flat_slope_pct": 4.07,
-        "flat_realized_vol_pct": 1.45,
-        "max_abs_flat_daily_return_pct": 3.64,
-        "avg_dollar_volume_m": 76.15,
-        "failed_conditions": [
           "flat_slope",
           "max_daily_move"
         ]
       },
       {
         "ticker": "DY",
-        "drop_pct": -18.27,
+        "drop_pct": -20.34,
         "flat_range_pct": 17.23,
-        "abs_flat_slope_pct": 3.11,
-        "flat_realized_vol_pct": 3.58,
+        "abs_flat_slope_pct": 6.82,
+        "flat_realized_vol_pct": 3.78,
         "max_abs_flat_daily_return_pct": 5.68,
-        "avg_dollar_volume_m": 147.02,
+        "avg_dollar_volume_m": 139.35,
         "failed_conditions": [
           "flat_range",
+          "flat_slope",
           "flat_vol",
           "max_daily_move"
         ]
@@ -205,9 +191,11 @@
       },
       {
         "scenario": "drop_min_15_pct",
-        "matched": 0,
-        "delta_vs_current": 0,
-        "top_tickers": [],
+        "matched": 1,
+        "delta_vs_current": 1,
+        "top_tickers": [
+          "URBN"
+        ],
         "overrides": {
           "min_drop_pct": 0.15
         }
@@ -259,10 +247,11 @@
       },
       {
         "scenario": "balanced",
-        "matched": 1,
-        "delta_vs_current": 1,
+        "matched": 2,
+        "delta_vs_current": 2,
         "top_tickers": [
-          "DK"
+          "URBN",
+          "IMKTA"
         ],
         "overrides": {
           "min_drop_pct": 0.15,
@@ -275,12 +264,13 @@
       },
       {
         "scenario": "broad_recall",
-        "matched": 3,
-        "delta_vs_current": 3,
+        "matched": 4,
+        "delta_vs_current": 4,
         "top_tickers": [
-          "DK",
+          "URBN",
           "IMKTA",
-          "PBF"
+          "MTN",
+          "COCO"
         ],
         "overrides": {
           "min_drop_pct": 0.12,
