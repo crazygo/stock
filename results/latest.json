@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-17T05:33:07.267187+00:00",
-  "as_of": "2026-12-16",
+  "generated_at_utc": "2026-12-18T05:33:03.175343+00:00",
+  "as_of": "2026-12-17",
   "execution": {
     "github_repository": "crazygo/stock",
-    "github_run_id": "49984508432",
+    "github_run_id": "50233007677",
     "github_run_attempt": "1"
   },
   "purpose": "candidate_generation_not_investment_advice",
@@ -38,7 +38,7 @@
   },
   "counts": {
     "universe": 5288,
-    "complete_bar_history": 4877,
+    "complete_bar_history": 4873,
     "matched": 0
   },
   "diagnostics": {
@@ -51,20 +51,20 @@
     "funnel": [
       {
         "step": "price_50_200",
-        "passed": 894,
-        "rejected_at_step": 3983,
-        "survival_from_previous_pct": 18.3
+        "passed": 908,
+        "rejected_at_step": 3965,
+        "survival_from_previous_pct": 18.6
       },
       {
         "step": "drop_18_45_pct",
-        "passed": 4,
-        "rejected_at_step": 890,
-        "survival_from_previous_pct": 0.4
+        "passed": 7,
+        "rejected_at_step": 901,
+        "survival_from_previous_pct": 0.8
       },
       {
         "step": "flat_range_le_7_pct",
         "passed": 0,
-        "rejected_at_step": 4,
+        "rejected_at_step": 7,
         "survival_from_previous_pct": 0.0
       },
       {
@@ -94,71 +94,71 @@
     ],
     "distributions": {
       "price_pool_drop_pct": {
-        "count": 894,
-        "p10": -5.64,
-        "p25": -2.61,
-        "p50": 0.24,
-        "p75": 4.11,
-        "p90": 8.07
+        "count": 908,
+        "p10": -7.18,
+        "p25": -3.86,
+        "p50": -0.83,
+        "p75": 2.42,
+        "p90": 6.43
       },
       "drop_pool_flat_range_pct": {
-        "count": 4,
-        "p10": 35.1,
-        "p25": 36.75,
-        "p50": 38.05,
-        "p75": 45.61,
-        "p90": 58.52
+        "count": 7,
+        "p10": 22.61,
+        "p25": 30.98,
+        "p50": 34.01,
+        "p75": 52.39,
+        "p90": 70.37
       },
       "drop_pool_abs_flat_slope_pct": {
-        "count": 4,
-        "p10": 18.48,
-        "p25": 18.98,
-        "p50": 19.37,
-        "p75": 25.48,
-        "p90": 36.29
+        "count": 7,
+        "p10": 6.75,
+        "p25": 12.98,
+        "p50": 17.99,
+        "p75": 28.19,
+        "p90": 37.81
       },
       "drop_pool_flat_realized_vol_pct": {
-        "count": 4,
-        "p10": 5.31,
-        "p25": 5.44,
-        "p50": 6.6,
-        "p75": 7.84,
-        "p90": 8.12
+        "count": 7,
+        "p10": 4.56,
+        "p25": 6.16,
+        "p50": 7.58,
+        "p75": 8.1,
+        "p90": 14.16
       },
       "drop_pool_max_abs_daily_return_pct": {
-        "count": 4,
-        "p10": 8.85,
-        "p25": 8.86,
-        "p50": 14.77,
-        "p75": 21.16,
-        "p90": 22.03
+        "count": 7,
+        "p10": 7.46,
+        "p25": 9.25,
+        "p50": 15.66,
+        "p75": 21.79,
+        "p90": 39.19
       },
       "drop_pool_avg_dollar_volume_m": {
-        "count": 4,
-        "p10": 24.72,
-        "p25": 48.2,
-        "p50": 153.87,
-        "p75": 719.76,
-        "p90": 1571.65
+        "count": 7,
+        "p10": 75.68,
+        "p25": 154.5,
+        "p50": 204.31,
+        "p75": 474.49,
+        "p90": 1279.93
       }
     },
     "independent_passes_after_price_and_drop": {
-      "drop_pool": 4,
+      "drop_pool": 7,
       "flat_range": 0,
       "flat_slope": 0,
       "flat_vol": 0,
       "max_daily_move": 0,
-      "liquidity": 3
+      "liquidity": 6
     },
     "drop_pool_details": [
       {
         "ticker": "HOV",
-        "drop_pct": -33.98,
+        "drop_pct": -34.96,
         "flat_range_pct": 34.01,
-        "abs_flat_slope_pct": 18.15,
-        "flat_realized_vol_pct": 5.51,
+        "abs_flat_slope_pct": 17.99,
+        "flat_realized_vol_pct": 5.54,
         "max_abs_flat_daily_return_pct": 8.86,
-        "avg_dollar_volume_m": 9.07,
+        "avg_dollar_volume_m": 8.15,
         "failed_conditions": [
           "flat_range",
           "flat_slope",
@@ -168,13 +168,13 @@
         ]
       },
       {
-        "ticker": "RH",
-        "drop_pct": -19.6,
-        "flat_range_pct": 67.13,
-        "abs_flat_slope_pct": 43.49,
-        "flat_realized_vol_pct": 8.3,
-        "max_abs_flat_daily_return_pct": 22.61,
-        "avg_dollar_volume_m": 246.48,
+        "ticker": "CRDO",
+        "drop_pct": -21.39,
+        "flat_range_pct": 29.03,
+        "abs_flat_slope_pct": 8.03,
+        "flat_realized_vol_pct": 7.58,
+        "max_abs_flat_daily_return_pct": 15.66,
+        "avg_dollar_volume_m": 702.31,
         "failed_conditions": [
           "flat_range",
           "flat_slope",
@@ -184,12 +184,12 @@
       },
       {
         "ticker": "MSTR",
-        "drop_pct": -18.62,
+        "drop_pct": -21.1,
         "flat_range_pct": 37.66,
-        "abs_flat_slope_pct": 19.26,
-        "flat_realized_vol_pct": 5.22,
-        "max_abs_flat_daily_return_pct": 8.85,
-        "avg_dollar_volume_m": 2139.57,
+        "abs_flat_slope_pct": 17.92,
+        "flat_realized_vol_pct": 6.78,
+        "max_abs_flat_daily_return_pct": 9.64,
+        "avg_dollar_volume_m": 2146.36,
         "failed_conditions": [
           "flat_range",
           "flat_slope",
@@ -198,13 +198,58 @@
         ]
       },
       {
-        "ticker": "FRHC",
-        "drop_pct": -18.54,
-        "flat_range_pct": 38.44,
-        "abs_flat_slope_pct": 19.48,
-        "flat_realized_vol_pct": 7.69,
-        "max_abs_flat_daily_return_pct": 20.68,
-        "avg_dollar_volume_m": 61.25,
+        "ticker": "DNTH",
+        "drop_pct": -19.91,
+        "flat_range_pct": 32.94,
+        "abs_flat_slope_pct": 20.16,
+        "flat_realized_vol_pct": 7.63,
+        "max_abs_flat_daily_return_pct": 20.96,
+        "avg_dollar_volume_m": 188.3,
+        "failed_conditions": [
+          "flat_range",
+          "flat_slope",
+          "flat_vol",
+          "max_daily_move"
+        ]
+      },
+      {
+        "ticker": "RH",
+        "drop_pct": -19.67,
+        "flat_range_pct": 67.13,
+        "abs_flat_slope_pct": 40.2,
+        "flat_realized_vol_pct": 8.56,
+        "max_abs_flat_daily_return_pct": 22.61,
+        "avg_dollar_volume_m": 246.66,
+        "failed_conditions": [
+          "flat_range",
+          "flat_slope",
+          "flat_vol",
+          "max_daily_move"
+        ]
+      },
+      {
+        "ticker": "ASO",
+        "drop_pct": -18.53,
+        "flat_range_pct": 12.97,
+        "abs_flat_slope_pct": 4.82,
+        "flat_realized_vol_pct": 3.09,
+        "max_abs_flat_daily_return_pct": 5.35,
+        "avg_dollar_volume_m": 120.7,
+        "failed_conditions": [
+          "flat_range",
+          "flat_slope",
+          "flat_vol",
+          "max_daily_move"
+        ]
+      },
+      {
+        "ticker": "MBX",
+        "drop_pct": -18.08,
+        "flat_range_pct": 75.22,
+        "abs_flat_slope_pct": 36.21,
+        "flat_realized_vol_pct": 22.56,
+        "max_abs_flat_daily_return_pct": 64.07,
+        "avg_dollar_volume_m": 204.31,
         "failed_conditions": [
           "flat_range",
           "flat_slope",
@@ -291,13 +336,16 @@
       },
       {
         "scenario": "broad_recall",
-        "matched": 4,
-        "delta_vs_current": 4,
+        "matched": 7,
+        "delta_vs_current": 7,
         "top_tickers": [
-          "UNF",
           "VSXY",
+          "UNF",
+          "ROST",
+          "SWKS",
           "OLED",
-          "COLM"
+          "CRUS",
+          "DECK"
         ],
         "overrides": {
           "min_drop_pct": 0.12,
